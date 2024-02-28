@@ -19,4 +19,14 @@ De onderstaande code staat in een FOR statement waar we alle data ophalen van el
 
 ## Dynamische Zoekfunctie met EJS
 
+```html 
+     <form action="/" method="get">
+        <div class="search-container">
+          <h3 class="sub-naam">Zoek Op Persoon</h3>
+          <input type="text" name="name" placeholder="Zoek op persoon">
+        </div>
+        <button type="submit">Bekijk Resultaten</button>
+     </form>
+```
+
 ## Like Button
