@@ -1,4 +1,4 @@
-## [Analyse](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/Analyse)
+## [Analyse](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/W3%E2%80%90Analyseren)
 > Lees hier hoe we het gezamenlijke project hebben opgepakt.
 
 ## [Ontwerpen](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/W3%E2%80%90Ontwerpen)
@@ -9,4 +9,6 @@
 
 
 ***
+
+> Geschreven door Jason Wong 🙉 
 
