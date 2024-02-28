@@ -89,7 +89,9 @@ if (query.name || query.id) {
 ```
 
 > EJS in de server.js file
-```ejs
+
+```js
+
 app.post('/:id/like-or-unlike', function (request, response) {
 
   fetchJson('https://fdnd.directus.app/items/person/' + request.params.id).then((apiResponse) => { // Het custom field is een String, dus die moeten we eerst omzetten (= parsen)
@@ -117,4 +119,5 @@ app.post('/:id/like-or-unlike', function (request, response) {
     })
   })
 })
+
 ```
