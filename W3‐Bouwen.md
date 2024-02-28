@@ -1,1 +1,1 @@
-Code ejs bouwen
+Als squad hadden we ervoor gekozen om gezamenlijk verder te bouwen op het ontwerp van Lisa dus met een repo zodat we taken konden verdelen en het beste resultaat zouden kunnen krijgen.
