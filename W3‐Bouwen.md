@@ -19,6 +19,7 @@ De onderstaande code staat in een FOR statement waar we alle data ophalen van el
 
 ## Dynamische Zoekfunctie met EJS
 
+> De HTML voor het zoekveld/form
 ```html 
      <form action="/" method="get">
         <div class="search-container">
