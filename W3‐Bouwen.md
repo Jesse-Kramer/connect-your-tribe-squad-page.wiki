@@ -30,4 +30,35 @@ De onderstaande code staat in een FOR statement waar we alle data ophalen van el
      </form>
 ```
 
+```js 
+if (query.name || query.id) {
+    var queryString = '?filter={';
+    var filters = [];
+
+    if (query.name) {
+      // Zet de naam eerst volledig naar kleine letters en vervolgens de eerste letter naar hoofdletter
+      var formattedName = query.name.toLowerCase().charAt(0).toUpperCase() + query.name.toLowerCase().slice(1);
+      filters.push('"name":"' + encodeURIComponent(formattedName) + '"');
+    }
+
+    if (query.id) {
+      filters.push('"squad_id":"' + encodeURIComponent(query.id) + '"');
+    }
+
+    queryString += filters.join(', ') + '}';
+
+    url += queryString;
+  } else {
+    // Maak url alleen voor squad_id 4
+    var queryString = '?filter={';
+    var filters = [];
+    filters.push('"squad_id":"' + 4 + '"');
+
+    queryString += filters.join(', ') + '}';
+
+    url += queryString;
+  }
+
+```
+
 ## Like Button
