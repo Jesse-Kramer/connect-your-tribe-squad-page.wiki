@@ -29,6 +29,7 @@ De onderstaande code staat in een FOR statement waar we alle data ophalen van el
         <button type="submit">Bekijk Resultaten</button>
      </form>
 ```
+> Dynamische zoekfunctie code met ejs
 
 ```js 
 if (query.name || query.id) {
