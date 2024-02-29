@@ -3,13 +3,13 @@
 ***
 
 
-## [Analyse]()
+## [Analyse](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/W2%E2%80%90Analyseren)
 > Lees hier hoe ik het begin van dit project heb opgepakt.
 
-## [Ontwerpen]()
+## [Ontwerpen](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/W2%E2%80%90Ontwerpen)
 > Bekijk hier de ontwerpen voor de squadpage.
 
-## [Bouwen]()
+## [Bouwen](https://github.com/Jesse-Kramer/connect-your-tribe-squad-page/wiki/W2%E2%80%90Bouwen)
 > Lees hier hoe ik ben begonnen met het bouwen van de website. 
 
 
